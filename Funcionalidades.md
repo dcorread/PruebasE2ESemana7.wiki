@@ -1,0 +1,5 @@
+1.	Iniciar sesión y cierre de sesión: prueba la funcionalidad de inicio de sesión y cierre de sesión del sitio Ghost para asegurarte de que los usuarios puedan autenticarse correctamente y acceder a las funcionalidades del sitio.
+2.	Creación, edición y eliminación de publicaciones: prueba la capacidad de crear, editar y eliminar publicaciones en tu sitio Ghost para asegurarte de que los usuarios puedan crear y gestionar contenido de manera efectiva.
+3.	Creación, edición y eliminación de páginas: prueba la capacidad de crear, editar y eliminar páginas en tu sitio Ghost para asegurarte de que los usuarios puedan crear y gestionar contenido estático de manera efectiva.
+4.	Gestión de etiquetas: prueba la capacidad de crear, editar y eliminar etiquetas en tu sitio Ghost para asegurarte de que los usuarios puedan organizar y clasificar el contenido de manera efectiva.
+5.	Configuración del sitio: prueba la capacidad de cambiar la configuración del sitio, como el nombre del sitio, la descripción y otras opciones de personalización.
