@@ -3,7 +3,7 @@
 ## Contenido
 
 - [Introducción](Introducción)
-- [Funcionalidades]()
+- [Funcionalidades](Funcionalidades)
 - [Escenarios de prueba]()
 - [Herramientas de automatización de pruebas]()
 
