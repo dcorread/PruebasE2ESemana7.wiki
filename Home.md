@@ -1,0 +1,14 @@
+# Pruebas E2E de la Aplicación Ghost
+
+## Contenido
+
+- [Introducción]()
+- [Funcionalidades]()
+- [Escenarios de prueba]()
+- [Herramientas de automatización de pruebas]()
+
+## Autores
+- Diego Alejandro Correa Díaz - d.corread@uniandes.edu.co
+- Juan Jose Chiroque
+- David Camilo Sanchez
+- Julio Cardenas Sotelo
