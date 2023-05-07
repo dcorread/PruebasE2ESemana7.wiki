@@ -8,7 +8,7 @@
 - [Herramientas de automatización de pruebas](Herramientas-de-automatización-de-pruebas)
 
 ## Autores
-- Diego Alejandro Correa Díaz - d.corread@uniandes.edu.co
-- Juan Jose Chiroque
-- David Camilo Sanchez
-- Julio Cardenas Sotelo
+- Diego Alejandro Correa Díaz - [d.corread@uniandes.edu.co](mailto:d.corread@uniandes.edu.co)
+- Juan Jose Chiroque - [j.chiroque@uniandes.edu.co](mailto:j.chiroque@uniandes.edu.co)
+- David Camilo Sanchez - [dc.sanchezm1@uniandes.edu.co](mailto:dc.sanchezm1@uniandes.edu.co)
+- Julio Cardenas Sotelo - [jc.cardenass12@uniandes.edu.co](mailto:jc.cardenass12@uniandes.edu.co)
