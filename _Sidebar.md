@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](wiki)
 - [Introducción]()
 - [Funcionalidades]()
 - [Escenarios de prueba]()
