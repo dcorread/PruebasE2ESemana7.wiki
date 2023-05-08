@@ -6,6 +6,8 @@
 - [Funcionalidades](Funcionalidades)
 - [Escenarios de prueba](Escenarios-de-prueba)
 - [Herramientas de automatización de pruebas](Herramientas-de-automatización-de-pruebas)
+- [Resultados de las pruebas]()
+- [Conclusiones]()
 
 ## Autores
 - Diego Alejandro Correa Díaz - [d.corread@uniandes.edu.co](mailto:d.corread@uniandes.edu.co)
