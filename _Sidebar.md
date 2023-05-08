@@ -1,5 +1,5 @@
 # Navegación
-- [Home](wiki)
+- [Home]()
 - [Introducción](Introducción)
 - [Funcionalidades](Funcionalidades)
 - [Escenarios de prueba](Escenarios-de-prueba)
