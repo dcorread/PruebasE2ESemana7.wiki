@@ -146,13 +146,27 @@
 - Resultados esperados:
    - El sitio web debe redirigir al usuario al destino del enlace, ya sea una página interna o externa.
 
-17. Verificar que las imágenes se cargan correctamente:
-- Descripción: Este escenario de prueba verifica que las imágenes en el sitio web se cargan correctamente.
+17. Verificación de carga de imágenes
+- Descripción: Este escenario tiene como objetivo verificar que las imágenes se cargan correctamente en los posts de la aplicación Ghost.
+- Precondiciones:
+   1.Tener al menos un post con una imagen agregada. 
+   2.Estar en la vista de detalle de un post que contenga una imagen.
 - Pasos:
-   1. Navegar a una página que contenga imágenes.
-   2. Verificar que las imágenes se cargan correctamente y se muestran en la página.
+   1.Inicie sesión en la aplicación Ghost.
+   2.Seleccione un post que contenga una imagen y haga clic en el enlace para ver el post completo.
+   3.Espere a que se cargue el post completo y verifique que la imagen se ha cargado correctamente en la página.
+   4.Verifique que la imagen se muestra en su tamaño original y que no está distorsionada o pixelada.
+   5.Si hay texto junto a la imagen, asegúrese de que el texto se ajuste correctamente alrededor de la imagen.
+   6.Si hay varias imágenes en el post, verifique que todas se cargan correctamente.
+   7.Si la imagen se carga lentamente, espere a que se complete la carga y verifique que la imagen se muestra correctamente después de cargarse por completo.
 - Resultados esperados:
-   - Las imágenes deben cargarse correctamente y mostrarse en la página.
+1. La imagen se carga correctamente en la página y se muestra en su tamaño original.
+2. El texto se ajusta correctamente alrededor de la imagen (si corresponde).
+3. Si hay varias imágenes, todas se cargan correctamente.
+4. La imagen no está distorsionada o pixelada.
+5. Si la imagen se carga lentamente, se carga por completo y se muestra correctamente después de cargarse.
+- Postcondiciones:
+1.El post se muestra correctamente y se pueden visualizar todas las imágenes que contiene.
 
 18. Verificar que los comentarios funcionan correctamente (si están habilitados en tu sitio):
 - Descripción: Este escenario de prueba verifica que la función de comentarios en el sitio web funciona correctamente.
@@ -174,10 +188,23 @@
 - Resultados esperados:
    - La publicación debe publicarse automáticamente en la fecha y hora especificadas.
 
-20. Verificar que el sitio se carga correctamente en diferentes navegadores y dispositivos:
-- Descripción: Este escenario de prueba verifica que el sitio web se carga correctamente en diferentes navegadores y dispositivos.
-- Pasos:
-   1. Abrir el sitio web en diferentes navegadores (por ejemplo, Google Chrome, Mozilla Firefox, Safari).
-   2. Abrir el sitio web en diferentes dispositivos (por ejemplo, computadora de escritorio, tableta, teléfono inteligente).
-- Resultados esperados:
-   - El sitio web debe cargarse correctamente en todos los navegadores y dispositivos probados, sin errores de visualización o funcionalidad. Cualquier problema encontrado debe ser documentado y reportado para su corrección.
+20. Verificación de la capacidad de búsqueda
+Descripción: Este escenario tiene como objetivo verificar que la función de búsqueda de la aplicación Ghost funciona correctamente.
+Precondiciones:
+Tener al menos 5 publicaciones creadas en la aplicación Ghost.
+Saber el título de al menos una de las publicaciones.
+Pasos:
+Inicie sesión en la aplicación Ghost.
+En la barra de navegación superior, seleccione la opción "Buscar".
+Ingrese el título de una publicación específica y haga clic en "Buscar".
+Verifique que se muestra la publicación correcta en los resultados de búsqueda.
+Ingrese un término de búsqueda más amplio (por ejemplo, una palabra clave relacionada con el contenido del sitio) y haga clic en "Buscar".
+Verifique que se muestran varias publicaciones relevantes en los resultados de búsqueda.
+Ingrese un término de búsqueda que no esté presente en ninguna publicación y haga clic en "Buscar".
+Verifique que se muestra un mensaje indicando que no se han encontrado resultados de búsqueda.
+Resultados esperados:
+La función de búsqueda encuentra correctamente la publicación específica cuando se ingresa su título.
+La búsqueda devuelve varias publicaciones relevantes cuando se ingresa un término de búsqueda más amplio.
+Cuando se busca un término de búsqueda que no está presente en ninguna publicación, se muestra un mensaje indicando que no se han encontrado resultados de búsqueda.
+Postcondiciones:
+La función de búsqueda de la aplicación Ghost ha sido verificada y se ha comprobado que funciona correctamente.
