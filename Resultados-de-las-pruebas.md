@@ -14,3 +14,14 @@ Uno de los problemas que encontramos fue que algunos tests dependían de otros, 
 
 Otro desafío fue que la librería no proporciona una manera fácil de acceder a las respuestas http, lo que dificultaba la verificación de la respuesta de una petición. Además, encontramos casos en los que la definición del selector era correcta pero no se ejecutaba, lo que requería la revisión y modificación del selector. Todo esto consumió tiempo y esfuerzo adicional.
 A pesar de estos desafíos, Playwright demostró ser una herramienta poderosa y útil para la automatización de pruebas. Todos los escenarios de prueba fueron ejecutados correctamente y la librería nos permitió interactuar con la aplicación de manera eficiente. En general, consideramos que Playwright es una buena opción para la automatización de pruebas E2E utilizando el patrón Page Model.
+
+
+# Regresión Visual
+
+## Cambios Detectados
+
+- POST – publicar post se agregó una nueva ventana de confirmación
+- STAFF – se eliminó el slug por miembro de la plataforma
+- PAGE – Al momento de cambiar el nombre de una página web se agregó una nueva ruta.
+- SETTINGS – Para acceder a los settings se agregó un paso más.
+- HOME – Cambio de ruta inicial, después de inicio de sesión.
