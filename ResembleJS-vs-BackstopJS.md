@@ -1,0 +1,13 @@
+# ResembleJS 
+
+ResembleJS es una herramienta de comparacion de imágenes que podemos usar durante pruebas de autoamatizacion, esto nos permite comparar imágenes para detectar las diferencias encontradas entre ellas. Esta caracteristica es bastante util para verificar si un sitio web o una aplicación movil, si fuera el caso, tienen la misma apariencia.
+Entre los principales beneficios, se trata de una herramienta gratutita y ademas de codigo abierto. Es facil de integrarse con otras herramientas. Asi como contar con compatibilidad con los formato de imágenes mas usados en la web como JPEG, PNG, entre otros. ResembleJS puede generar un informe que se resulta facil de identificar las diferencias de las imágenes.
+Por otro lado, en caso usemos imágenes grandes, esta herramienta puede llegar a ser lenta. Ademas, en caso existan diferencias muy pequenas, es posible que no puedan ser detectadas por ResembleJS. De la misma manera, en caso las imágenes no sean de buen calidad, la comparacion no tendra una buena presicion.
+
+# BackstopJS 
+
+BackstopJS es una herramienta para pruebas automatizadas para comparar diferentes versiones de un mismo sitio como parte de una regresion visual. Funciona principalmente a traves de la capturas de pantalla que permiten detectar cambios visuales en una sitio web o aplicación.
+Entre sus beneficios, no solo trabaja con imágenes ya generadas previmaente sino permite automatizar las pruebas para diferentes entornos como navegadores o dispositivos. Asi como tambien realizar pruebas sobre aplicaciones, no solo sobre sitios web. Posee ademas una alta capacidad para configurar los informes de resultados a detalle. Tambien, se integra facilmente como API de automatizacion como Jest o Mocha, asi como herramientas como Selenium.
+
+Por el contrario, la configuracion puede llegar a ser compleja y requerir tener conocmiento tecnicos especificos. Ademas, no es posible detectar cambios a nivel de accebilidad. Asimismo, puede ser dificil ajustar la tolerancia de las diferencias para evitar falsos positivos o falsos negativos. Tambien, es posibe que las pruebas puedan toman cierto tiempo en ejecutarse debido a que se incluye las capturas de pantalla.
+En caso solo necesitemos la comparacion de imagenes de los resultados de regresesin visual, ResembleJS es una buena opcion. Por el contrario, si se necesita un nivel alto de personalizacion o ejecutacion en diferentes entornos, BackstopJS es una buena alternativa
