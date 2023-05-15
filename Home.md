@@ -6,6 +6,7 @@
 - [Funcionalidades](Funcionalidades)
 - [Escenarios de prueba](Escenarios-de-prueba)
 - [Herramientas de automatización de pruebas](Herramientas-de-automatización-de-pruebas)
+- [Pros y Contras]()
 - [Resultados de las pruebas](Resultados-de-las-pruebas)
 - [Conclusiones](Conclusiones)
 
